@@ -2896,6 +2896,7 @@
                     <constraint id="8756-4290-ad54-fe4c" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
+                    <cost name=" Minerals" typeId="5bcf-897a-a5c9-d0e8" value="0"/>
                     <cost name="  Gas" typeId="1719-6214-392e-e53f" value="0"/>
                     <cost name="   Core" typeId="472f-46af-8e02-bfbf" value="0"/>
                     <cost name="    Elite" typeId="f5f9-3591-0f2d-0a53" value="0"/>
@@ -3111,7 +3112,7 @@
           <selectionEntryGroups>
             <selectionEntryGroup name="Any Phase" id="ee85-f056-5683-dd10" hidden="false">
               <selectionEntries>
-                <selectionEntry name="Plague Warden" id="0407-15e0-b829-8c7d" hidden="false" import="true" type="upgrade">
+                <selectionEntry name="Plague Warden" id="0407-15e0-b829-8c7d" defaultAmount="1" hidden="false" import="true" type="upgrade">
                   <constraints>
                     <constraint id="9871-1df9-b70c-55ae" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
@@ -3139,7 +3140,7 @@
             </selectionEntryGroup>
             <selectionEntryGroup name="Assault Phase" id="a4c9-3516-1e24-14d6" hidden="false">
               <selectionEntries>
-                <selectionEntry name="Bio-Kill Switch" id="2323-8d74-08cf-0f7e" hidden="false" import="true" type="upgrade">
+                <selectionEntry name="Bio-Kill Switch" id="2323-8d74-08cf-0f7e" defaultAmount="1" hidden="false" import="true" type="upgrade">
                   <constraints>
                     <constraint id="5cf3-8ad4-25bb-8e41" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
