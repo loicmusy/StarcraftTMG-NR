@@ -2724,7 +2724,6 @@
       </costs>
       <infoLinks>
         <infoLink name="Live for the Swarm!" id="cf22-dcc2-5997-c476" hidden="false" targetId="aa77-c332-cac7-e79d" type="profile"/>
-        <infoLink name="Detonation" id="864c-9c12-bbc5-fdb2" hidden="false" targetId="2668-70e7-7ade-3bef" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Infested Marines" id="e083-1abf-4f05-e9d2" hidden="false" typeId="18be-d8b9-8024-4925" typeName="Unit">
@@ -2782,6 +2781,12 @@
               </conditions>
             </modifier>
           </modifiers>
+        </profile>
+        <profile name="Detonation" id="1e44-10d2-d49b-ecaf" hidden="false" typeId="a305-fb8b-8be3-f0fe" typeName="Rules (Any Phase)">
+          <characteristics>
+            <characteristic name="Effect" typeId="616e-c7be-abff-a2bf">Immediately before any models in this Unit are Destroyed, Enemy Units Within 2&quot; suffers Hits 1 (1) for each model in this Unit that will be Destroyed.</characteristic>
+            <characteristic name="Cost" typeId="1696-5ea7-559b-bb8b">Reaction (1 BM)</characteristic>
+          </characteristics>
         </profile>
       </profiles>
       <selectionEntries>
@@ -2957,7 +2962,6 @@
       </costs>
       <infoLinks>
         <infoLink name="Live for the Swarm!" id="6a24-9442-e1cc-be09" hidden="false" targetId="aa77-c332-cac7-e79d" type="profile"/>
-        <infoLink name="Detonation" id="f70f-6b2c-426c-bac4" hidden="false" targetId="2668-70e7-7ade-3bef" type="profile"/>
         <infoLink name="Burrow Ambush" id="6ab1-5b14-e734-2117" hidden="false" targetId="6a03-719a-49fe-1fd4" type="profile"/>
         <infoLink name="Plagued Munitions" id="e217-3c06-4ac8-884d" hidden="false" targetId="14ce-76e3-8408-6a19" type="profile"/>
       </infoLinks>
@@ -3015,6 +3019,12 @@
             <characteristic name="S.Die" typeId="52f3-3434-e741-a217"/>
             <characteristic name="Dmg" typeId="5665-56ad-b90d-ffc7">1</characteristic>
             <characteristic name="Keyword" typeId="9b72-90e3-8130-46b1"/>
+          </characteristics>
+        </profile>
+        <profile name="Detonation" id="d830-6a56-9aff-f8d2" hidden="false" typeId="a305-fb8b-8be3-f0fe" typeName="Rules (Any Phase)">
+          <characteristics>
+            <characteristic name="Effect" typeId="616e-c7be-abff-a2bf">Immediately before any models in this Unit are Destroyed, Enemy Units Within 2&quot; suffers Hits 1 (2) for each model in this Unit that will be Destroyed.</characteristic>
+            <characteristic name="Cost" typeId="1696-5ea7-559b-bb8b">Reaction (1 BM)</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -3421,12 +3431,6 @@
       <characteristics>
         <characteristic name="Effect" typeId="616e-c7be-abff-a2bf">When this Unit attacks an Enemy Unit with the INFESTATION Status or a Unit Within 6&quot; of any Source of Creep or Creep Tumor, its Infested C-14 Rifle and all Close Combat Attacks gain PRECISION (2).</characteristic>
         <characteristic name="Cost" typeId="1696-5ea7-559b-bb8b">Passive</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Detonation" id="2668-70e7-7ade-3bef" hidden="false" typeId="a305-fb8b-8be3-f0fe" typeName="Rules (Any Phase)">
-      <characteristics>
-        <characteristic name="Effect" typeId="616e-c7be-abff-a2bf">Immediately before any models in this Unit are Destroyed, Enemy Units Within 2&quot; suffers Hits 1 (1) for each model in this Unit that will be Destroyed.</characteristic>
-        <characteristic name="Cost" typeId="1696-5ea7-559b-bb8b">Reaction (1 BM)</characteristic>
       </characteristics>
     </profile>
     <profile name="Plagued Munitions" id="14ce-76e3-8408-6a19" hidden="false" typeId="07ee-ef54-fbf7-5ca9" typeName="Rules (Assault Phase)">
