@@ -3034,6 +3034,9 @@
         <categoryLink name="Infested" id="faad-23a0-2721-4105" hidden="false" primary="false" targetId="5ac6-2b07-e877-f330"/>
         <categoryLink name="Ground" id="4622-8b3b-954e-e214" hidden="false" primary="false" targetId="b947-4784-f388-d6a2"/>
       </categoryLinks>
+      <constraints>
+        <constraint id="e496-d1ff-9f7d-aedf" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
       <costs>
         <cost name=" Minerals" typeId="5bcf-897a-a5c9-d0e8" value="240"/>
         <cost name="  Gas" typeId="1719-6214-392e-e53f" value="0"/>
