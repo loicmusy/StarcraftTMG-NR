@@ -2377,8 +2377,8 @@
         </selectionEntry>
         <selectionEntry name="Slayer" id="2f7b-e667-8329-af8b" hidden="false" import="true" type="upgrade">
           <constraints>
-            <constraint id="de7f-3137-16dc-3a6f-min" field="selections" scope="parent" shared="true" type="min" value="1"/>
-            <constraint id="de7f-3137-16dc-3a6f-max" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="de7f-3137-16dc-3a6f-min" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="de7f-3137-16dc-3a6f-max" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <modifiers>
             <modifier field="de7f-3137-16dc-3a6f-min" type="set" value="2">
