@@ -2611,9 +2611,10 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Infested Command Center" id="78f5-12f6-138c-6189" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Infested Command Center" id="78f5-12f6-138c-6189" hidden="true" import="true" type="upgrade">
       <categoryLinks>
         <categoryLink name="Tactical" id="b7cf-f7c8-5fd2-3450" hidden="false" primary="true" targetId="6042-132c-4895-cde4"/>
+        <categoryLink name="Stukov&apos;s Forces" id="6c95-85aa-9d5b-ab44" hidden="false" primary="false" targetId="19de-2b6b-c584-7f84"/>
       </categoryLinks>
       <constraints>
         <constraint id="af8e-a358-d370-d666" field="selections" scope="parent" shared="true" type="max" value="1"/>
@@ -2632,6 +2633,13 @@
       <infoLinks>
         <infoLink name="Scanner Sweep" id="b2d8-ff1c-3771-22ca" hidden="false" targetId="16b5-88bb-8bfd-f258" type="profile"/>
       </infoLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="ac40-ac91-83e8-9452" childName="Stukov&apos;s Forces" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <profiles>
         <profile name="Parasitic Bio-Toxins" id="f617-accb-d44e-e71e" hidden="false" typeId="ec1d-63b8-de26-1894" typeName="Rules (Movement Phase)">
           <characteristics>
