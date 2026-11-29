@@ -2090,6 +2090,9 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Barracks (Reactor)" id="ee49-f56c-d17a-d3cf" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Tactical" id="d3f7-4ead-1e09-d438" hidden="false" primary="true" targetId="6042-132c-4895-cde4"/>
+      </categoryLinks>
       <constraints>
         <constraint id="3cc0-3793-1336-4660" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
       </constraints>
