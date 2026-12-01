@@ -10,9 +10,9 @@
     <categoryEntry name="Khalai" id="2586-d7c3-73d1-767f" hidden="false"/>
     <categoryEntry name="Nerazim" id="270e-fd7b-cf96-a10f" hidden="false"/>
     <categoryEntry name="Templar Caste" id="4145-00ad-e852-8e94" hidden="false"/>
+    <categoryEntry name="Tal&apos;darim" id="d934-b949-3c1d-e484" hidden="false"/>
   </categoryEntries>
   <entryLinks>
-    <entryLink name="Char Plains" id="dmap-link-0005" hidden="false" import="true" targetId="9710-c30a-2bb5-708a" type="selectionEntry"/>
     <entryLink name="Deployment Maps" id="0950-da2b-d79a-88fe" hidden="false" import="true" targetId="d444-6767-cbfc-bf56" type="selectionEntry"/>
     <entryLink name="Mission Card" id="4d05-baf0-5014-387b" hidden="false" import="true" targetId="64dc-91cd-0746-c7d3" type="selectionEntry"/>
   </entryLinks>
@@ -2141,8 +2141,8 @@
     </selectionEntry>
     <selectionEntry name="Tal&apos;darim" id="ac40-1c7e-e935-f2dc" hidden="false" import="true" type="upgrade">
       <categoryLinks>
-        <categoryLink name="Tal&apos;darim" id="15fb-4f29-ab80-188a" hidden="false" primary="false" targetId="b9be-91cd-490a-bbe7"/>
         <categoryLink name="Faction" id="b757-89eb-a866-f440" hidden="false" primary="true" targetId="7786-b4c1-7de3-915c"/>
+        <categoryLink name="Tal&apos;darim" id="f6da-5ff1-e77f-37a5" hidden="false" primary="false" targetId="d934-b949-3c1d-e484"/>
       </categoryLinks>
       <costs>
         <cost name=" Minerals" typeId="5bcf-897a-a5c9-d0e8" value="0"/>
@@ -2208,7 +2208,7 @@
         <categoryLink name="Other" id="f051-114f-e2aa-62f4" hidden="false" primary="true" targetId="576e-0d70-bca0-9668"/>
         <categoryLink name="Armoured" id="038a-f7f4-5304-9c85" hidden="false" primary="false" targetId="03d5-bf1b-74fa-ae6a"/>
         <categoryLink name="Ground" id="6a83-e624-2a9c-15c0" hidden="false" primary="false" targetId="b947-4784-f388-d6a2"/>
-        <categoryLink name="Tal&apos;darim" id="edca-15d7-28f1-7061" hidden="false" primary="false" targetId="b9be-91cd-490a-bbe7"/>
+        <categoryLink name="Tal&apos;darim" id="6e05-b491-6402-301c" hidden="false" primary="false" targetId="d934-b949-3c1d-e484"/>
       </categoryLinks>
       <constraints>
         <constraint id="7570-739b-66cd-c782" field="selections" scope="parent" shared="true" type="max" value="1"/>
@@ -2280,7 +2280,7 @@
         <categoryLink name="Armoured" id="563a-1e53-23c7-99f8" hidden="false" primary="false" targetId="03d5-bf1b-74fa-ae6a"/>
         <categoryLink name=" Mechanical" id="5069-ccef-95ae-903d" hidden="false" primary="false" targetId="e9d0-aa9f-8c5e-a2c3"/>
         <categoryLink name="Ground" id="369e-1467-da4b-7914" hidden="false" primary="false" targetId="b947-4784-f388-d6a2"/>
-        <categoryLink name="Tal&apos;darim" id="3822-3a9b-93f3-2e69" hidden="false" primary="false" targetId="b9be-91cd-490a-bbe7"/>
+        <categoryLink name="Tal&apos;darim" id="e242-af1d-4e9f-991b" hidden="false" primary="false" targetId="d934-b949-3c1d-e484"/>
       </categoryLinks>
       <costs>
         <cost name=" Minerals" typeId="5bcf-897a-a5c9-d0e8" value="180"/>
