@@ -2419,7 +2419,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Bile Launcher" id="0f80-f2a5-ec3a-86a2" hidden="false" import="true" type="unit">
+    <selectionEntry name="Bile Launcher" id="0f80-f2a5-ec3a-86a2" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Support" id="e67e-37a4-47b3-9163" hidden="false" primary="true" targetId="4b2e-4afe-1949-a29b"/>
         <categoryLink name="Armoured" id="2ccc-cdab-49fd-7f55" hidden="false" primary="false" targetId="03d5-bf1b-74fa-ae6a"/>

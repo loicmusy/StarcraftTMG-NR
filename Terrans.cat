@@ -1755,7 +1755,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Sabotage Drone" id="0d3a-9c04-5e2f-7458" hidden="true" import="true" type="upgrade">
+    <selectionEntry name="Sabotage Drone" id="0d3a-9c04-5e2f-7458" hidden="true" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Armoured" id="4e56-6231-23ae-45ff" hidden="false" primary="false" targetId="03d5-bf1b-74fa-ae6a"/>
         <categoryLink name=" Mechanical" id="ac70-ad37-7538-d53c" hidden="false" primary="false" targetId="e9d0-aa9f-8c5e-a2c3"/>

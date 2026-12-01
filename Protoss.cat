@@ -709,7 +709,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Pylon" id="b174-1572-feda-5f15" hidden="true" import="true" type="unit">
+    <selectionEntry name="Pylon" id="b174-1572-feda-5f15" hidden="true" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Other" id="ab09-3621-a57f-ac54" primary="true" targetId="576e-0d70-bca0-9668"/>
         <categoryLink name="Armoured" id="2913-ffec-a79f-4fa0" primary="false" targetId="03d5-bf1b-74fa-ae6a"/>
@@ -1718,7 +1718,7 @@
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Tassadar" id="6c5a-37a6-1a23-40dd" hidden="false" import="true" type="unit">
+    <selectionEntry name="Tassadar" id="6c5a-37a6-1a23-40dd" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Hero" id="652c-a9b6-ef58-0283" hidden="false" primary="true" targetId="1ae2-afdf-6b77-0afe"/>
         <categoryLink name="Unique" id="2deb-148a-f8d6-f09b" hidden="false" primary="false" targetId="5adb-d04b-d3a5-9c7b"/>
@@ -2203,7 +2203,7 @@
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Tal&apos;darim Pylon" id="328f-3640-12ef-9a3f" hidden="true" import="true" type="unit">
+    <selectionEntry name="Tal&apos;darim Pylon" id="328f-3640-12ef-9a3f" hidden="true" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Other" id="f051-114f-e2aa-62f4" hidden="false" primary="true" targetId="576e-0d70-bca0-9668"/>
         <categoryLink name="Armoured" id="038a-f7f4-5304-9c85" hidden="false" primary="false" targetId="03d5-bf1b-74fa-ae6a"/>
@@ -2382,7 +2382,7 @@
             <cost name="     EN" typeId="2498-bcf5-4ce6-ba10" value="0"/>
           </costs>
         </selectionEntry>
-        <selectionEntry name="Slayer" id="2f7b-e667-8329-af8b" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Slayer" id="2f7b-e667-8329-af8b" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="de7f-3137-16dc-3a6f-min" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
             <constraint id="de7f-3137-16dc-3a6f-max" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
@@ -2402,7 +2402,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Alarak" id="17d8-aef2-947f-ed04" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Alarak" id="17d8-aef2-947f-ed04" hidden="false" import="true" type="model">
       <comment>Best Boi</comment>
       <categoryLinks>
         <categoryLink name="Biological" id="c505-002a-a5bb-92d1" hidden="false" primary="false" targetId="8b0f-c3cd-9487-5030"/>
@@ -2500,7 +2500,7 @@
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Reaver" id="a5d8-674b-6eb6-09fe" hidden="false" import="true" type="unit">
+    <selectionEntry name="Reaver" id="a5d8-674b-6eb6-09fe" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Elite" id="4990-c00e-9283-91df" hidden="false" primary="true" targetId="1239-f2f6-df3a-784b"/>
         <categoryLink name="Armoured" id="b444-facd-b5a8-54c8" hidden="false" primary="false" targetId="03d5-bf1b-74fa-ae6a"/>
@@ -2665,7 +2665,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Phasing Scarab" id="801b-8152-d071-47b1" hidden="true" import="true" type="unit">
+    <selectionEntry name="Phasing Scarab" id="801b-8152-d071-47b1" hidden="true" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Other" id="6cfd-4d0f-9268-8d39" hidden="false" primary="true" targetId="576e-0d70-bca0-9668"/>
         <categoryLink name="Psionic" id="5b26-e02f-cd25-77c2" hidden="false" primary="false" targetId="b915-b8d0-e25e-d12c"/>
@@ -2736,7 +2736,7 @@
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Scarab" id="00fe-624f-5e29-bdb1" hidden="true" import="true" type="unit">
+    <selectionEntry name="Scarab" id="00fe-624f-5e29-bdb1" hidden="true" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Other" id="839c-c0f7-49ca-f45d" hidden="false" primary="true" targetId="576e-0d70-bca0-9668"/>
         <categoryLink name="Psionic" id="b2d3-1a15-7816-076a" hidden="false" primary="false" targetId="b915-b8d0-e25e-d12c"/>
@@ -2806,7 +2806,7 @@
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Solarite Scarab" id="f4d1-e6dd-9470-c622" hidden="true" import="true" type="unit">
+    <selectionEntry name="Solarite Scarab" id="f4d1-e6dd-9470-c622" hidden="true" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Other" id="49be-876c-81cb-8688" hidden="false" primary="true" targetId="576e-0d70-bca0-9668"/>
         <categoryLink name="Psionic" id="70b3-6500-beb5-7fc5" hidden="false" primary="false" targetId="b915-b8d0-e25e-d12c"/>
