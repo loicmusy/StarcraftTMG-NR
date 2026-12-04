@@ -1203,10 +1203,11 @@
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Malignant Creep" id="ebc2-f1cf-aea1-c9c8" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Malignant Creep" id="ebc2-f1cf-aea1-c9c8" hidden="true" import="true" type="upgrade">
       <categoryLinks>
         <categoryLink name="Tactical" id="abd2-f57f-8b85-e6ee" hidden="false" primary="false" targetId="6042-132c-4895-cde4"/>
         <categoryLink name="Creep" id="2ce5-ca97-d069-a4b8" primary="true" targetId="33f8-3892-abc6-952c"/>
+        <categoryLink name="Kerrigan&apos;s Swarm" id="3f5f-1456-3d17-47ca" hidden="false" primary="false" targetId="f1c3-0af6-78ba-727a"/>
       </categoryLinks>
       <costs>
         <cost name="  Gas" typeId="1719-6214-392e-e53f" value="10"/>
@@ -1220,9 +1221,9 @@
         <infoLink name="Living Glob of Tissue" id="62ac-4073-93b7-9e5c" hidden="false" targetId="0e98-3f8d-2fc8-74f9" type="profile"/>
       </infoLinks>
       <modifiers>
-        <modifier field="hidden" type="set" value="true">
+        <modifier field="hidden" type="set" value="false">
           <conditions>
-            <condition childId="ac40-ac91-83e8-9452" childName="Stukov&apos;s Forces" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+            <condition childId="062f-f5a3-8d83-3ceb" childName="Kerrigan&apos;s Swarm" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -2023,10 +2024,11 @@
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Reactive Creep" id="385a-ad89-b71b-17c0" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Reactive Creep" id="385a-ad89-b71b-17c0" hidden="true" import="true" type="upgrade">
       <categoryLinks>
         <categoryLink name="Creep" id="622a-e874-83bd-4032" hidden="false" primary="true" targetId="33f8-3892-abc6-952c"/>
         <categoryLink name="Tactical" id="8e47-98cd-8932-1414" hidden="false" primary="false" targetId="6042-132c-4895-cde4"/>
+        <categoryLink name="Zagara&apos;s Swarm" id="1027-e8be-4367-9584" hidden="false" primary="false" targetId="bf0c-dea4-0e62-722f"/>
       </categoryLinks>
       <costs>
         <cost name=" Minerals" typeId="5bcf-897a-a5c9-d0e8" value="0"/>
@@ -2040,9 +2042,9 @@
         <cost name="     EN" typeId="2498-bcf5-4ce6-ba10" value="0"/>
       </costs>
       <modifiers>
-        <modifier field="hidden" type="set" value="true">
+        <modifier field="hidden" type="set" value="false">
           <conditions>
-            <condition childId="ac40-ac91-83e8-9452" childName="Stukov&apos;s Forces" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+            <condition childId="9816-fbfc-ba6d-25b9" childName="Zagara&apos;s Swarm" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
