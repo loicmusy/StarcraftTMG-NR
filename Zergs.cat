@@ -3005,10 +3005,10 @@
             <characteristic name="Keyword" typeId="454d-a5c1-6c5e-8a4e">BURST FIRE 6&quot; (2)</characteristic>
           </characteristics>
         </profile>
-        <profile name="Spread Infestation" id="2bbf-3411-464a-c273" hidden="false" typeId="ec1d-63b8-de26-1894" typeName="Rules (Movement Phase)">
+        <profile name="Spread Infestation" id="2bbf-3411-464a-c273" hidden="false" typeId="a305-fb8b-8be3-f0fe" typeName="Rules (Any Phase)">
           <characteristics>
-            <characteristic name="Effect" typeId="1c06-5502-fb5a-616e">Target an Enemy Unit Within 8&quot;. The targeted Unit gains the INFESTATION Status. For the purpose of resolving Special Abilities, this effect is treated as a DEBUFF.</characteristic>
-            <characteristic name="Cost" typeId="e11e-d579-0142-8de4">Active (1 BM)</characteristic>
+            <characteristic name="Effect" typeId="616e-c7be-abff-a2bf">Target an Enemy Unit Within 8&quot;. The targeted Unit gains the INFESTATION Status. For the purpose of resolving Special Abilities, this effect is treated as a DEBUFF.</characteristic>
+            <characteristic name="Cost" typeId="1696-5ea7-559b-bb8b">Active (1 BM)</characteristic>
           </characteristics>
         </profile>
         <profile name="Bayonet" id="2b30-f9cf-5763-eb10" hidden="false" typeId="7b96-11fe-e87a-e61c" typeName="Combat Weapon">
