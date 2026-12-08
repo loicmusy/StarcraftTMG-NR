@@ -2520,6 +2520,8 @@
       </costs>
       <infoLinks>
         <infoLink name="SUMMON (Unit Name)" id="d2ac-22f1-ab76-9625" hidden="false" targetId="1a39-f874-fdf2-c983" type="rule"/>
+        <infoLink name="Scarab" id="f790-d715-b834-40f7" hidden="false" targetId="7772-01a7-022a-53a4" type="profile"/>
+        <infoLink name="Scarab Detonation" id="283b-5c80-023a-ee60" hidden="false" targetId="6b3e-edcc-c72f-7efd" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Reaver" id="40a1-1828-ef8e-6277" hidden="false" typeId="18be-d8b9-8024-4925" typeName="Unit">
@@ -2602,6 +2604,10 @@
                     <cost name="     BM" typeId="2b0c-c74f-79d5-5637" value="0"/>
                     <cost name="     EN" typeId="2498-bcf5-4ce6-ba10" value="0"/>
                   </costs>
+                  <infoLinks>
+                    <infoLink name="Solarite Scarab" id="4a45-cff1-402d-08d1" hidden="false" targetId="9fbd-2770-eaff-9be0" type="profile"/>
+                    <infoLink name="Solarite Blast" id="0351-dc1c-010f-5967" hidden="false" targetId="5065-020b-5cba-91f0" type="profile"/>
+                  </infoLinks>
                   <profiles>
                     <profile name="Solarite Scarab" id="2134-7ef2-6e93-6540" hidden="false" typeId="ec1d-63b8-de26-1894" typeName="Rules (Movement Phase)">
                       <characteristics>
@@ -2650,6 +2656,10 @@
                     <cost name="     BM" typeId="2b0c-c74f-79d5-5637" value="0"/>
                     <cost name="     EN" typeId="2498-bcf5-4ce6-ba10" value="0"/>
                   </costs>
+                  <infoLinks>
+                    <infoLink name="Phasing Scarab" id="0b9a-7f09-b83c-b6bd" hidden="false" targetId="0482-5082-9760-7fe1" type="profile"/>
+                    <infoLink name="Phase Blast" id="4b41-8286-b940-b3eb" hidden="false" targetId="8a7e-15a0-0c5e-b226" type="profile"/>
+                  </infoLinks>
                   <profiles>
                     <profile name="Phasing Scarab" id="9af8-0c9e-9734-78e6" hidden="false" typeId="ec1d-63b8-de26-1894" typeName="Rules (Movement Phase)">
                       <characteristics>
@@ -2678,6 +2688,8 @@
       <infoLinks>
         <infoLink name="CRITICAL HIT (X)" id="d887-08a9-3cbd-43da" hidden="false" targetId="3f61-d287-410a-0484" type="rule"/>
         <infoLink name="PIERCE [TAG] X" id="cf37-b1bf-e378-aa74" hidden="false" targetId="8a5b-c6c7-6abf-6879" type="rule"/>
+        <infoLink name="Phasing Scarab" id="b207-fce1-827a-30d8" hidden="false" targetId="0482-5082-9760-7fe1" type="profile"/>
+        <infoLink name="Phase Blast" id="f8a2-5385-612f-eb0b" hidden="false" targetId="8a7e-15a0-0c5e-b226" type="profile"/>
       </infoLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="false">
@@ -2687,17 +2699,6 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Phasing Scarab" id="0482-5082-9760-7fe1" hidden="false" typeId="18be-d8b9-8024-4925" typeName="Unit">
-          <characteristics>
-            <characteristic name="Shd" typeId="4301-e83c-7226-741a">1</characteristic>
-            <characteristic name="Spd" typeId="1b39-d395-b125-7ea9">3</characteristic>
-            <characteristic name="Arm" typeId="08b0-2471-8408-9222">6+</characteristic>
-            <characteristic name="Eva" typeId="bc5e-a9b9-f09d-8dec">3+</characteristic>
-            <characteristic name="HP" typeId="e275-f946-72ee-4a48">2</characteristic>
-            <characteristic name="Size" typeId="357b-9a74-5a55-800e">1</characteristic>
-            <characteristic name="Supply" typeId="4fa8-90ab-7d11-c8e3">1: 0</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Timed Life" id="9b9f-42d9-65d6-0d9e" hidden="false" typeId="a305-fb8b-8be3-f0fe" typeName="Rules (Any Phase)">
           <characteristics>
             <characteristic name="Effect" typeId="616e-c7be-abff-a2bf">Remove this Unit at the End of the Round.</characteristic>
@@ -2722,18 +2723,6 @@
             <characteristic name="Cost" typeId="06d2-1c49-1cfc-44f5">Passive</characteristic>
           </characteristics>
         </profile>
-        <profile name="Phase Blast" id="8a7e-15a0-0c5e-b226" hidden="false" typeId="7b96-11fe-e87a-e61c" typeName="Combat Weapon">
-          <characteristics>
-            <characteristic name="Rng" typeId="f6d9-ff21-6fe9-b821">E</characteristic>
-            <characteristic name="Tgt" typeId="0bf8-6c63-e593-8417">Ground</characteristic>
-            <characteristic name="RoA" typeId="af32-03e6-6c32-3580">6</characteristic>
-            <characteristic name="Hit" typeId="61d4-8e80-254a-ab52">2+</characteristic>
-            <characteristic name="Surge" typeId="d7e0-90d3-308e-c357">Armoured</characteristic>
-            <characteristic name="S.Die" typeId="52f3-3434-e741-a217">D3</characteristic>
-            <characteristic name="Dmg" typeId="5665-56ad-b90d-ffc7">1</characteristic>
-            <characteristic name="Keyword" typeId="9b72-90e3-8130-46b1">CRITICAL HIT (2), PIERCE Armoured (2)</characteristic>
-          </characteristics>
-        </profile>
       </profiles>
     </selectionEntry>
     <selectionEntry name="Scarab" id="00fe-624f-5e29-bdb1" hidden="true" import="true" type="model">
@@ -2748,6 +2737,8 @@
       </constraints>
       <infoLinks>
         <infoLink name="CRITICAL HIT (X)" id="1d59-ceed-c74c-039d" hidden="false" targetId="3f61-d287-410a-0484" type="rule"/>
+        <infoLink name="Scarab" id="120e-aa8e-f43b-bbbb" hidden="false" targetId="7772-01a7-022a-53a4" type="profile"/>
+        <infoLink name="Scarab Detonation" id="807a-033e-d4a0-f72a" hidden="false" targetId="6b3e-edcc-c72f-7efd" type="profile"/>
       </infoLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="false">
@@ -2757,17 +2748,6 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Scarab" id="7772-01a7-022a-53a4" hidden="false" typeId="18be-d8b9-8024-4925" typeName="Unit">
-          <characteristics>
-            <characteristic name="Shd" typeId="4301-e83c-7226-741a">1</characteristic>
-            <characteristic name="Spd" typeId="1b39-d395-b125-7ea9">3</characteristic>
-            <characteristic name="Arm" typeId="08b0-2471-8408-9222">6+</characteristic>
-            <characteristic name="Eva" typeId="bc5e-a9b9-f09d-8dec">3+</characteristic>
-            <characteristic name="HP" typeId="e275-f946-72ee-4a48">2</characteristic>
-            <characteristic name="Size" typeId="357b-9a74-5a55-800e">1</characteristic>
-            <characteristic name="Supply" typeId="4fa8-90ab-7d11-c8e3">1: 0</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Timed Life" id="d235-7b35-6dc3-a997" hidden="false" typeId="a305-fb8b-8be3-f0fe" typeName="Rules (Any Phase)">
           <characteristics>
             <characteristic name="Effect" typeId="616e-c7be-abff-a2bf">Remove this Unit at the End of the Round.</characteristic>
@@ -2792,18 +2772,6 @@
             <characteristic name="Cost" typeId="06d2-1c49-1cfc-44f5">Passive</characteristic>
           </characteristics>
         </profile>
-        <profile name="Scarab Detonation" id="6b3e-edcc-c72f-7efd" hidden="false" typeId="7b96-11fe-e87a-e61c" typeName="Combat Weapon">
-          <characteristics>
-            <characteristic name="Rng" typeId="f6d9-ff21-6fe9-b821">E</characteristic>
-            <characteristic name="Tgt" typeId="0bf8-6c63-e593-8417">Ground</characteristic>
-            <characteristic name="RoA" typeId="af32-03e6-6c32-3580">12</characteristic>
-            <characteristic name="Hit" typeId="61d4-8e80-254a-ab52">2+</characteristic>
-            <characteristic name="Surge" typeId="d7e0-90d3-308e-c357"/>
-            <characteristic name="S.Die" typeId="52f3-3434-e741-a217"/>
-            <characteristic name="Dmg" typeId="5665-56ad-b90d-ffc7">1</characteristic>
-            <characteristic name="Keyword" typeId="9b72-90e3-8130-46b1">CRITICAL HIT (2)</characteristic>
-          </characteristics>
-        </profile>
       </profiles>
     </selectionEntry>
     <selectionEntry name="Solarite Scarab" id="f4d1-e6dd-9470-c622" hidden="true" import="true" type="model">
@@ -2819,6 +2787,8 @@
       <infoLinks>
         <infoLink name="CRITICAL HIT (X)" id="9031-a3f4-84c8-9676" hidden="false" targetId="3f61-d287-410a-0484" type="rule"/>
         <infoLink name="INSTANT" id="e042-977e-b890-2d26" hidden="false" targetId="a6a8-9065-8680-ddbd" type="rule"/>
+        <infoLink name="Solarite Scarab" id="32a7-5124-ceb2-47fb" hidden="false" targetId="9fbd-2770-eaff-9be0" type="profile"/>
+        <infoLink name="Solarite Blast" id="d16e-aa66-319c-9714" hidden="false" targetId="5065-020b-5cba-91f0" type="profile"/>
       </infoLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="false">
@@ -2828,17 +2798,6 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Solarite Scarab" id="9fbd-2770-eaff-9be0" hidden="false" typeId="18be-d8b9-8024-4925" typeName="Unit">
-          <characteristics>
-            <characteristic name="Shd" typeId="4301-e83c-7226-741a">1</characteristic>
-            <characteristic name="Spd" typeId="1b39-d395-b125-7ea9">5</characteristic>
-            <characteristic name="Arm" typeId="08b0-2471-8408-9222">6+</characteristic>
-            <characteristic name="Eva" typeId="bc5e-a9b9-f09d-8dec">3+</characteristic>
-            <characteristic name="HP" typeId="e275-f946-72ee-4a48">2</characteristic>
-            <characteristic name="Size" typeId="357b-9a74-5a55-800e">1</characteristic>
-            <characteristic name="Supply" typeId="4fa8-90ab-7d11-c8e3">1: 0</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Timed Life" id="edbf-31a0-8079-23fa" hidden="false" typeId="a305-fb8b-8be3-f0fe" typeName="Rules (Any Phase)">
           <characteristics>
             <characteristic name="Effect" typeId="616e-c7be-abff-a2bf">Remove this Unit at the End of the Round.</characteristic>
@@ -2861,18 +2820,6 @@
           <characteristics>
             <characteristic name="Effect" typeId="97a6-bd65-3d58-17e9">Immediately after this Unit completes a successful Charge, it performs a Close Combat Attack against one of the targets of that Charge. Immediately after this Close Combat Attack is resolved, remove this Unit from the battlefield.</characteristic>
             <characteristic name="Cost" typeId="06d2-1c49-1cfc-44f5">Passive</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="Solarite Blast" id="5065-020b-5cba-91f0" hidden="false" typeId="7b96-11fe-e87a-e61c" typeName="Combat Weapon">
-          <characteristics>
-            <characteristic name="Rng" typeId="f6d9-ff21-6fe9-b821">E</characteristic>
-            <characteristic name="Tgt" typeId="0bf8-6c63-e593-8417">Ground</characteristic>
-            <characteristic name="RoA" typeId="af32-03e6-6c32-3580">5</characteristic>
-            <characteristic name="Hit" typeId="61d4-8e80-254a-ab52">2+</characteristic>
-            <characteristic name="Surge" typeId="d7e0-90d3-308e-c357"/>
-            <characteristic name="S.Die" typeId="52f3-3434-e741-a217"/>
-            <characteristic name="Dmg" typeId="5665-56ad-b90d-ffc7">2</characteristic>
-            <characteristic name="Keyword" typeId="9b72-90e3-8130-46b1">CRITICAL HIT (2), INSTANT</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -2930,6 +2877,75 @@
       <characteristics>
         <characteristic name="Effect" typeId="1c06-5502-fb5a-616e">Resolve the PLACE (6) effect. Models set by this effect cannot be set up Within the Engagement Range of any Enemy Unit.</characteristic>
         <characteristic name="Cost" typeId="e11e-d579-0142-8de4">Active (1 PE)</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Scarab" id="7772-01a7-022a-53a4" hidden="false" typeId="18be-d8b9-8024-4925" typeName="Unit">
+      <characteristics>
+        <characteristic name="Shd" typeId="4301-e83c-7226-741a">1</characteristic>
+        <characteristic name="Spd" typeId="1b39-d395-b125-7ea9">3</characteristic>
+        <characteristic name="Arm" typeId="08b0-2471-8408-9222">6+</characteristic>
+        <characteristic name="Eva" typeId="bc5e-a9b9-f09d-8dec">3+</characteristic>
+        <characteristic name="HP" typeId="e275-f946-72ee-4a48">2</characteristic>
+        <characteristic name="Size" typeId="357b-9a74-5a55-800e">1</characteristic>
+        <characteristic name="Supply" typeId="4fa8-90ab-7d11-c8e3">1: 0</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Solarite Scarab" id="9fbd-2770-eaff-9be0" hidden="false" typeId="18be-d8b9-8024-4925" typeName="Unit">
+      <characteristics>
+        <characteristic name="Shd" typeId="4301-e83c-7226-741a">1</characteristic>
+        <characteristic name="Spd" typeId="1b39-d395-b125-7ea9">5</characteristic>
+        <characteristic name="Arm" typeId="08b0-2471-8408-9222">6+</characteristic>
+        <characteristic name="Eva" typeId="bc5e-a9b9-f09d-8dec">3+</characteristic>
+        <characteristic name="HP" typeId="e275-f946-72ee-4a48">2</characteristic>
+        <characteristic name="Size" typeId="357b-9a74-5a55-800e">1</characteristic>
+        <characteristic name="Supply" typeId="4fa8-90ab-7d11-c8e3">1: 0</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Phasing Scarab" id="0482-5082-9760-7fe1" hidden="false" typeId="18be-d8b9-8024-4925" typeName="Unit">
+      <characteristics>
+        <characteristic name="Shd" typeId="4301-e83c-7226-741a">1</characteristic>
+        <characteristic name="Spd" typeId="1b39-d395-b125-7ea9">3</characteristic>
+        <characteristic name="Arm" typeId="08b0-2471-8408-9222">6+</characteristic>
+        <characteristic name="Eva" typeId="bc5e-a9b9-f09d-8dec">3+</characteristic>
+        <characteristic name="HP" typeId="e275-f946-72ee-4a48">2</characteristic>
+        <characteristic name="Size" typeId="357b-9a74-5a55-800e">1</characteristic>
+        <characteristic name="Supply" typeId="4fa8-90ab-7d11-c8e3">1: 0</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Scarab Detonation" id="6b3e-edcc-c72f-7efd" hidden="false" typeId="7b96-11fe-e87a-e61c" typeName="Combat Weapon">
+      <characteristics>
+        <characteristic name="Rng" typeId="f6d9-ff21-6fe9-b821">E</characteristic>
+        <characteristic name="Tgt" typeId="0bf8-6c63-e593-8417">Ground</characteristic>
+        <characteristic name="RoA" typeId="af32-03e6-6c32-3580">12</characteristic>
+        <characteristic name="Hit" typeId="61d4-8e80-254a-ab52">2+</characteristic>
+        <characteristic name="Surge" typeId="d7e0-90d3-308e-c357"/>
+        <characteristic name="S.Die" typeId="52f3-3434-e741-a217"/>
+        <characteristic name="Dmg" typeId="5665-56ad-b90d-ffc7">1</characteristic>
+        <characteristic name="Keyword" typeId="9b72-90e3-8130-46b1">CRITICAL HIT (2)</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Solarite Blast" id="5065-020b-5cba-91f0" hidden="false" typeId="7b96-11fe-e87a-e61c" typeName="Combat Weapon">
+      <characteristics>
+        <characteristic name="Rng" typeId="f6d9-ff21-6fe9-b821">E</characteristic>
+        <characteristic name="Tgt" typeId="0bf8-6c63-e593-8417">Ground</characteristic>
+        <characteristic name="RoA" typeId="af32-03e6-6c32-3580">5</characteristic>
+        <characteristic name="Hit" typeId="61d4-8e80-254a-ab52">2+</characteristic>
+        <characteristic name="Surge" typeId="d7e0-90d3-308e-c357"/>
+        <characteristic name="S.Die" typeId="52f3-3434-e741-a217"/>
+        <characteristic name="Dmg" typeId="5665-56ad-b90d-ffc7">2</characteristic>
+        <characteristic name="Keyword" typeId="9b72-90e3-8130-46b1">CRITICAL HIT (2), INSTANT</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Phase Blast" id="8a7e-15a0-0c5e-b226" hidden="false" typeId="7b96-11fe-e87a-e61c" typeName="Combat Weapon">
+      <characteristics>
+        <characteristic name="Rng" typeId="f6d9-ff21-6fe9-b821">E</characteristic>
+        <characteristic name="Tgt" typeId="0bf8-6c63-e593-8417">Ground</characteristic>
+        <characteristic name="RoA" typeId="af32-03e6-6c32-3580">6</characteristic>
+        <characteristic name="Hit" typeId="61d4-8e80-254a-ab52">2+</characteristic>
+        <characteristic name="Surge" typeId="d7e0-90d3-308e-c357">Armoured</characteristic>
+        <characteristic name="S.Die" typeId="52f3-3434-e741-a217">D3</characteristic>
+        <characteristic name="Dmg" typeId="5665-56ad-b90d-ffc7">1</characteristic>
+        <characteristic name="Keyword" typeId="9b72-90e3-8130-46b1">CRITICAL HIT (2), PIERCE Armoured (2)</characteristic>
       </characteristics>
     </profile>
   </sharedProfiles>
