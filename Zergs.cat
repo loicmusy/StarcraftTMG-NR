@@ -2279,7 +2279,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Defiler" id="be84-6b50-90eb-1be2" hidden="false" import="true" type="unit">
+    <selectionEntry name="Defiler" id="be84-6b50-90eb-1be2" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Support" id="8dd3-c8b8-8c10-af70" hidden="false" primary="true" targetId="4b2e-4afe-1949-a29b"/>
         <categoryLink name="Biological" id="5318-e10e-2974-fc98" hidden="false" primary="false" targetId="8b0f-c3cd-9487-5030"/>
