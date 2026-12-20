@@ -2843,13 +2843,6 @@
                     <cost name="     BM" typeId="2b0c-c74f-79d5-5637" value="0"/>
                     <cost name="     EN" typeId="2498-bcf5-4ce6-ba10" value="0"/>
                   </costs>
-                  <modifiers>
-                    <modifier field="hidden" type="set" value="true">
-                      <conditions>
-                        <condition childId="a8fa-bb93-658b-ec88" childName="Wild Mutation" field="selections" scope="unit" shared="true" type="atLeast" value="1"/>
-                      </conditions>
-                    </modifier>
-                  </modifiers>
                   <profiles>
                     <profile name="Infested Missile Launcher - Scourgeshot" id="4353-5366-6fa5-f473" hidden="false" typeId="e8b6-5b29-e80c-a3b3" typeName="Assault Weapon">
                       <characteristics>
@@ -2880,13 +2873,6 @@
                     <cost name="     BM" typeId="2b0c-c74f-79d5-5637" value="0"/>
                     <cost name="     EN" typeId="2498-bcf5-4ce6-ba10" value="0"/>
                   </costs>
-                  <modifiers>
-                    <modifier field="hidden" type="set" value="true">
-                      <conditions>
-                        <condition childId="a8fa-bb93-658b-ec88" childName="Wild Mutation" field="selections" scope="unit" shared="true" type="atLeast" value="1"/>
-                      </conditions>
-                    </modifier>
-                  </modifiers>
                   <profiles>
                     <profile name="Infested Missile Launcher - Acid Blast" id="bffb-3f36-c388-8755" hidden="false" typeId="e8b6-5b29-e80c-a3b3" typeName="Assault Weapon">
                       <characteristics>
