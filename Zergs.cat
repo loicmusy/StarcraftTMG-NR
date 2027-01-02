@@ -2069,7 +2069,7 @@
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Zagara" id="4d0a-612f-59dc-215c" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Zagara" id="4d0a-612f-59dc-215c" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Hero" id="d9ed-98ef-ce8e-f309" hidden="false" primary="true" targetId="1ae2-afdf-6b77-0afe"/>
         <categoryLink name="Biological" id="ac50-aa9a-e397-1a31" hidden="false" primary="false" targetId="8b0f-c3cd-9487-5030"/>
@@ -3025,7 +3025,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Stukov" id="d6c8-468b-fb6e-49b2" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Stukov" id="d6c8-468b-fb6e-49b2" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Hero" id="1abc-8a90-405f-f8fe" hidden="false" primary="true" targetId="1ae2-afdf-6b77-0afe"/>
         <categoryLink name="Biological" id="78d3-e43d-af23-d575" hidden="false" primary="false" targetId="8b0f-c3cd-9487-5030"/>
